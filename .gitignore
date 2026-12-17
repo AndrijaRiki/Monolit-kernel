@@ -1,6 +1,6 @@
 # Generated files
 /kernel.asm
-.kernel
+/kernel
 
 # Test directories
 /test/
