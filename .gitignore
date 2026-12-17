@@ -1,0 +1,7 @@
+# Generated files
+/kernel.asm
+.kernel
+
+# Test directories
+/test/
+/testovi/
